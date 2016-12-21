@@ -1,1 +1,1 @@
-Welcome to the tmux-wiki wiki!
+Welcome to the tmux wiki!
