@@ -1,8 +1,9 @@
 List sessions
 -
+    tmux ls
 
-`$ tmux ls`
+    shoemartCodeDeploy: 2 windows (created Mon Dec 12 15:58:48 2016) [318x74]
 
-`shoemartCodeDeploy: 2 windows (created Mon Dec 12 15:58:48 2016) [318x74]`
-
-`$tmux attach-session -t shoemartCodeDeploy`
+Attach session
+-
+    tmux attach-session -t shoemartCodeDeploy
