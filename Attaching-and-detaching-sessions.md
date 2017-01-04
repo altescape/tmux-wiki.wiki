@@ -1,13 +1,4 @@
-Sessions
-========
-:toc:
-:toc-placement: preamble
-:toclevels: 2
-
-// Need some preamble to get TOC:
-{empty}
-
-== Listing sessions
+## Listing sessions
 
     tmux ls
 
@@ -20,11 +11,11 @@ or if you named a session:
     nameOfSession: 2 windows (created Mon Dec 12 15:58:48 2016) [318x74]
 
 
-== Attaching to a session
+## Attaching to a session
 
     tmux attach-session -t shoemartCodeDeploy
 
 
-== Detaching from a session
+## Detaching from a session
 
-    ctrl + b + d 
+<kbd>ctrl</kbd> <kbd>b</kbd> + <kbd>d</kbd>
